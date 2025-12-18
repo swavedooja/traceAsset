@@ -1,7 +1,7 @@
 {
   "name": "traceroov0.2",
   "version": "1.0.0",
-  "homepage": "https://swavedooja.github.io/traceroo/",
+  "homepage": "https://swavedooja.github.io/traceAsset/",
   "main": "index.ts",
   "scripts": {
     "start": "expo start --port 8082",
